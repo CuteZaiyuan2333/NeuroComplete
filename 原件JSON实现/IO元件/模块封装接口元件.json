@@ -1,0 +1,17 @@
+{
+  "name": "ModuleEncapsulationInterfaceComponent",
+  "inputs": [
+    {"name": "InputPort", "type": "Float|Int|Bool|Vector|Custom"},
+    {"name": "PortCount", "type": "Int"},
+    {"name": "DataType", "type": "String"},
+    {"name": "InterfaceName", "type": "String"}
+  ],
+  "outputs": [
+    {"name": "OutputPort", "type": "Float|Int|Bool|Vector|Custom"}
+  ],
+  "components": [
+    {"name": "PortCountSetting", "type": "NumberBox"},
+    {"name": "DataTypeSelector", "type": "Dropdown"},
+    {"name": "InterfaceNameInput", "type": "TextBox"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "SignalDebugComponent",
+  "inputs": [
+    {"name": "SignalInput", "type": "Float|Int|Bool|Vector"},
+    {"name": "MonitorPort", "type": "Int"},
+    {"name": "SamplingFrequency", "type": "Float"},
+    {"name": "TriggerCondition", "type": "String"}
+  ],
+  "outputs": [
+    {"name": "DebugData", "type": "Curve|Array|String"},
+    {"name": "ExceptionHint", "type": "String"}
+  ],
+  "components": [
+    {"name": "SignalCurveDisplay", "type": "Plot"},
+    {"name": "SamplingFrequencySetting", "type": "NumberBox"},
+    {"name": "TriggerConditionSetting", "type": "TextBox"},
+    {"name": "PortSelector", "type": "Dropdown"}
+  ]
+}

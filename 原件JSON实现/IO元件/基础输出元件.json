@@ -1,0 +1,16 @@
+{
+  "name": "BasicOutputComponent",
+  "inputs": [
+    {"name": "DataInput", "type": "Float|Int|Bool|Vector|Image"},
+    {"name": "PortNumber", "type": "Int"},
+    {"name": "DataFormat", "type": "String"}
+  ],
+  "outputs": [
+    {"name": "ExternalOutput", "type": "Float|Int|Bool|Vector|Image"}
+  ],
+  "components": [
+    {"name": "OutputBox", "type": "TextBox"},
+    {"name": "TypeSelector", "type": "Dropdown"},
+    {"name": "PortNumberSetting", "type": "NumberBox"}
+  ]
+}

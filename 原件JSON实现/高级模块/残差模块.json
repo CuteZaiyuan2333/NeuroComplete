@@ -1,0 +1,15 @@
+{
+  "name": "ResidualModule",
+  "inputs": [
+    { "name": "MainBranchInput", "type": "Array<Float>|Array<Array<Float>>" },
+    { "name": "ResidualBranchInput", "type": "Array<Float>|Array<Array<Float>>" }
+  ],
+  "outputs": [
+    { "name": "OutputFeatureMap", "type": "Array<Float>|Array<Array<Float>>" }
+  ],
+  "components": [
+    { "name": "MainBranchInput", "type": "TextBox" },
+    { "name": "ResidualBranchInput", "type": "TextBox" },
+    { "name": "OutputFeatureMapDisplay", "type": "TextBox" }
+  ]
+}

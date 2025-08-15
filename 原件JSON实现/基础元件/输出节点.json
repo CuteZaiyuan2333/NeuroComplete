@@ -1,0 +1,12 @@
+{
+  "name": "OutputNode",
+  "inputs": [
+    { "name": "ActivationOrPrediction", "type": "Float|Array<Float>" }
+  ],
+  "outputs": [
+    { "name": "DisplayResult", "type": "Float|Array<Float>" }
+  ],
+  "components": [
+    { "name": "ResultDisplay", "type": "NumberBox|TextBox" }
+  ]
+}

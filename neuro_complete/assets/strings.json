@@ -1,0 +1,15 @@
+{
+  "title": "NeuroComplete",
+  "start_game": "Start Game",
+  "sandbox_mode": "Sandbox Mode",
+  "settings": "Settings",
+  "exit": "Exit",
+  "component": "Component",
+  "main_menu": "Main Menu",
+  "files": "Files",
+  "readme": "README",
+  "paste": "Paste",
+  "copy": "Copy",
+  "cut": "Cut",
+  "refresh": "Refresh"
+}

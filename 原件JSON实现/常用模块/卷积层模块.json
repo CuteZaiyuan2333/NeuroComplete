@@ -1,0 +1,19 @@
+{
+  "name": "ConvolutionLayerModule",
+  "inputs": [
+    {"name": "InputFeatureMap", "type": "Array<Array<Float>>|Array<Array<Array<Float>>>"},
+    {"name": "Kernel", "type": "Array<Array<Float>>|Array<Array<Array<Float>>>"},
+    {"name": "Stride", "type": "Int"},
+    {"name": "Padding", "type": "Int"}
+  ],
+  "outputs": [
+    {"name": "OutputFeatureMap", "type": "Array<Array<Float>>|Array<Array<Array<Float>>>"}
+  ],
+  "components": [
+    {"name": "KernelInput", "type": "TableEditor"},
+    {"name": "StrideSetting", "type": "NumberBox"},
+    {"name": "PaddingSetting", "type": "NumberBox"},
+    {"name": "InputFeatureMapInput", "type": "TextBox"},
+    {"name": "OutputFeatureMapDisplay", "type": "TextBox"}
+  ]
+}

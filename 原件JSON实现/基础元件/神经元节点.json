@@ -1,0 +1,19 @@
+{
+  "name": "NeuronNode",
+  "inputs": [
+    {"name": "InputVector", "type": "Array<Float>"},
+    {"name": "Weight", "type": "Array<Float>"},
+    {"name": "Bias", "type": "Float"}
+  ],
+  "outputs": [
+    {"name": "WeightedSumZ", "type": "Float"},
+    {"name": "ActivationA", "type": "Float"}
+  ],
+  "components": [
+    {"name": "InputVectorInput", "type": "TextBox"},
+    {"name": "WeightInput", "type": "TextBox|Slider"},
+    {"name": "BiasInput", "type": "TextBox|Slider"},
+    {"name": "WeightedSumDisplay", "type": "NumberBox"},
+    {"name": "ActivationDisplay", "type": "NumberBox"}
+  ]
+}

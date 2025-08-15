@@ -1,0 +1,13 @@
+{
+  "name": "InputNode",
+  "inputs": [
+    {"name": "ExternalData", "type": "Array<Float>"}
+  ],
+  "outputs": [
+    {"name": "InputVector", "type": "Array<Float>"}
+  ],
+  "components": [
+    {"name": "DataInput", "type": "TextBox"},
+    {"name": "InputVectorDisplay", "type": "TextBox"}
+  ]
+}

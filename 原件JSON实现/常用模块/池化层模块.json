@@ -1,0 +1,19 @@
+{
+  "name": "PoolingLayerModule",
+  "inputs": [
+    {"name": "InputFeatureMap", "type": "Array<Array<Float>>|Array<Array<Array<Float>>>"},
+    {"name": "PoolingType", "type": "String"},
+    {"name": "PoolingWindowSize", "type": "Int"},
+    {"name": "Stride", "type": "Int"}
+  ],
+  "outputs": [
+    {"name": "OutputFeatureMap", "type": "Array<Array<Float>>|Array<Array<Array<Float>>>"}
+  ],
+  "components": [
+    {"name": "PoolingTypeSelector", "type": "Dropdown"},
+    {"name": "WindowSizeSetting", "type": "NumberBox"},
+    {"name": "StrideSetting", "type": "NumberBox"},
+    {"name": "InputFeatureMapInput", "type": "TextBox"},
+    {"name": "OutputFeatureMapDisplay", "type": "TextBox"}
+  ]
+}

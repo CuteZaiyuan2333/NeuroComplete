@@ -1,0 +1,15 @@
+{
+  "name": "WeightBiasSettingNode",
+  "inputs": [
+    {"name": "Weight", "type": "Array<Float>"},
+    {"name": "Bias", "type": "Float"}
+  ],
+  "outputs": [
+    {"name": "ParameterValue", "type": "Array<Float>|Float"}
+  ],
+  "components": [
+    {"name": "WeightInput", "type": "TextBox|Slider"},
+    {"name": "BiasInput", "type": "TextBox|Slider"},
+    {"name": "ParameterDisplay", "type": "NumberBox"}
+  ]
+}

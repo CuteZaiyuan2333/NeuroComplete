@@ -1,0 +1,15 @@
+{
+  "name": "ActivationFunctionNode",
+  "inputs": [
+    {"name": "WeightedSumZ", "type": "Float"},
+    {"name": "ActivationType", "type": "Enum[ReLU,Sigmoid]"}
+  ],
+  "outputs": [
+    {"name": "ActivationA", "type": "Float"}
+  ],
+  "components": [
+    {"name": "ActivationTypeSelector", "type": "Dropdown"},
+    {"name": "WeightedSumInput", "type": "NumberBox"},
+    {"name": "ActivationDisplay", "type": "NumberBox"}
+  ]
+}

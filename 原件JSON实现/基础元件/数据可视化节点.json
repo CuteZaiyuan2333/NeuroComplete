@@ -1,0 +1,15 @@
+{
+  "name": "DataVisualizationNode",
+  "inputs": [
+    {"name": "NumericData", "type": "Float|Array<Float>|HistoryData"},
+    {"name": "VisualizationType", "type": "Enum[Line,Bar,Heatmap]"}
+  ],
+  "outputs": [
+    {"name": "VisualizationImage", "type": "GraphicObject"}
+  ],
+  "components": [
+    {"name": "VisualizationTypeSelector", "type": "Dropdown"},
+    {"name": "DataInput", "type": "TextBox"},
+    {"name": "ImageDisplay", "type": "Plot"}
+  ]
+}

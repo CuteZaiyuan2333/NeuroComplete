@@ -1,0 +1,18 @@
+{
+  "name": "BasicInputComponent",
+  "inputs": [
+    {"name": "DataInput", "type": "Float|Int|Bool|Vector|Image"},
+    {"name": "PortNumber", "type": "Int"},
+    {"name": "DataFormat", "type": "String"},
+    {"name": "InitialValue", "type": "Any"}
+  ],
+  "outputs": [
+    {"name": "OutputData", "type": "Float|Int|Bool|Vector|Image"}
+  ],
+  "components": [
+    {"name": "InputBox", "type": "TextBox"},
+    {"name": "TypeSelector", "type": "Dropdown"},
+    {"name": "PortNumberSetter", "type": "NumberBox"},
+    {"name": "InitialValueSetter", "type": "TextBox"}
+  ]
+}

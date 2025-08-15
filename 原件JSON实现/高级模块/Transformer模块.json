@@ -1,0 +1,17 @@
+{
+  "name": "TransformerModule",
+  "inputs": [
+    { "name": "InputSequence", "type": "Array<Array<Float>>" },
+    { "name": "AttentionWeightParameter", "type": "Array<Float>" },
+    { "name": "FeedForwardParameter", "type": "Array<Float>" }
+  ],
+  "outputs": [
+    { "name": "OutputSequence", "type": "Array<Array<Float>>" }
+  ],
+  "components": [
+    { "name": "AttentionParameterInput", "type": "TextBox" },
+    { "name": "FeedForwardParameterInput", "type": "TextBox" },
+    { "name": "InputSequenceInput", "type": "TextBox" },
+    { "name": "OutputSequenceDisplay", "type": "TextBox" }
+  ]
+}

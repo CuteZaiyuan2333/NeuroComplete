@@ -1,0 +1,18 @@
+{
+  "name": "GraphNeuralNetworkModule",
+  "inputs": [
+    { "name": "NodeFeature", "type": "Array<Array<Float>>" },
+    { "name": "EdgeFeature", "type": "Array<Array<Float>>" },
+    { "name": "AdjacencyMatrix", "type": "Array<Array<Int>>" }
+  ],
+  "outputs": [
+    { "name": "NodeOutputFeature", "type": "Array<Array<Float>>" },
+    { "name": "EdgeOutputFeature", "type": "Array<Array<Float>>" }
+  ],
+  "components": [
+    { "name": "NodeFeatureInput", "type": "TableEditor" },
+    { "name": "EdgeFeatureInput", "type": "TableEditor" },
+    { "name": "AdjacencyMatrixInput", "type": "TableEditor" },
+    { "name": "OutputFeatureDisplay", "type": "TableEditor" }
+  ]
+}

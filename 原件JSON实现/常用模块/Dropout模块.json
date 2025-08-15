@@ -1,0 +1,15 @@
+{
+  "name": "DropoutModule",
+  "inputs": [
+    { "name": "InputVectorOrFeatureMap", "type": "Array<Float>|Array<Array<Float>>" },
+    { "name": "DropoutProbability", "type": "Float" }
+  ],
+  "outputs": [
+    { "name": "OutputVectorOrFeatureMap", "type": "Array<Float>|Array<Array<Float>>" }
+  ],
+  "components": [
+    { "name": "DropoutProbabilitySetting", "type": "NumberBox" },
+    { "name": "InputDataInput", "type": "TextBox" },
+    { "name": "OutputDataDisplay", "type": "TextBox" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "FullyConnectedLayerModule",
+  "inputs": [
+    {"name": "InputVector", "type": "Array<Float>"},
+    {"name": "WeightMatrix", "type": "Array<Array<Float>>"},
+    {"name": "BiasVector", "type": "Array<Float>"}
+  ],
+  "outputs": [
+    {"name": "OutputVector", "type": "Array<Float>"}
+  ],
+  "components": [
+    {"name": "WeightMatrixInput", "type": "TableEditor"},
+    {"name": "BiasVectorInput", "type": "TextBox"},
+    {"name": "InputVectorInput", "type": "TextBox"},
+    {"name": "OutputVectorDisplay", "type": "TextBox"}
+  ]
+}

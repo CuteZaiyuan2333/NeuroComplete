@@ -1,0 +1,17 @@
+{
+  "name": "GatedUnitModule",
+  "inputs": [
+    {"name": "InputSequence", "type": "Array<Array<Float>>"},
+    {"name": "GatingParameter", "type": "Array<Float>"},
+    {"name": "UnitType", "type": "String"}
+  ],
+  "outputs": [
+    {"name": "OutputSequence", "type": "Array<Array<Float>>"}
+  ],
+  "components": [
+    {"name": "UnitTypeSelector", "type": "Dropdown"},
+    {"name": "ParameterInput", "type": "TextBox"},
+    {"name": "InputSequenceInput", "type": "TextBox"},
+    {"name": "OutputSequenceDisplay", "type": "TextBox"}
+  ]
+}

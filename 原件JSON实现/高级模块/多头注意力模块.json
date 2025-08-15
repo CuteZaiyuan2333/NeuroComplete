@@ -1,0 +1,19 @@
+{
+  "name": "MultiHeadAttentionModule",
+  "inputs": [
+    {"name": "InputSequence", "type": "Array<Array<Float>>"},
+    {"name": "QueryParameter", "type": "Array<Array<Float>>"},
+    {"name": "KeyParameter", "type": "Array<Array<Float>>"},
+    {"name": "ValueParameter", "type": "Array<Array<Float>>"},
+    {"name": "NumHeads", "type": "Int"}
+  ],
+  "outputs": [
+    {"name": "OutputSequence", "type": "Array<Array<Float>>"}
+  ],
+  "components": [
+    {"name": "NumHeadsSetting", "type": "NumberBox"},
+    {"name": "ParameterInput", "type": "TableEditor"},
+    {"name": "InputSequenceInput", "type": "TextBox"},
+    {"name": "OutputSequenceDisplay", "type": "TextBox"}
+  ]
+}

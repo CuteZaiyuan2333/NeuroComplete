@@ -1,0 +1,17 @@
+{
+  "name": "NormalizationLayerModule",
+  "inputs": [
+    {"name": "InputFeature", "type": "Array<Float>|Array<Array<Float>>"},
+    {"name": "NormalizationParameter", "type": "Array<Float>"},
+    {"name": "NormalizationType", "type": "String"}
+  ],
+  "outputs": [
+    {"name": "OutputFeature", "type": "Array<Float>|Array<Array<Float>>"}
+  ],
+  "components": [
+    {"name": "NormalizationTypeSelector", "type": "Dropdown"},
+    {"name": "ParameterInput", "type": "TextBox"},
+    {"name": "InputFeatureInput", "type": "TextBox"},
+    {"name": "OutputFeatureDisplay", "type": "TextBox"}
+  ]
+}

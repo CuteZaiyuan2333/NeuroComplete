@@ -1,0 +1,17 @@
+{
+  "name": "LossFunctionNode",
+  "inputs": [
+    {"name": "Prediction", "type": "Float|Array<Float>"},
+    {"name": "Target", "type": "Float|Array<Float>"},
+    {"name": "LossType", "type": "Enum[MSE,BCE]"}
+  ],
+  "outputs": [
+    {"name": "LossValue", "type": "Float"}
+  ],
+  "components": [
+    {"name": "LossTypeSelector", "type": "Dropdown"},
+    {"name": "PredictionInput", "type": "TextBox"},
+    {"name": "TargetInput", "type": "TextBox"},
+    {"name": "LossValueDisplay", "type": "NumberBox"}
+  ]
+}
